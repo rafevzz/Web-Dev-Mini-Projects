@@ -7,7 +7,7 @@ Welcome to my collection of frontend mini-projects! This repository serves as a 
 
 ## 📁 Projects Index
 
-Here is a list of the projects currently available in this repository. Click on any project name to view its source code and specific documentation!
+Here is a list of the projects currently available in this repository, Click on any project name to view its source code and specific documentation!
 
 | # | Project Name | Core Focus | Link |
 |---|--------------|------------|------|
